@@ -1,0 +1,11 @@
+{
+  "name": "02-kill-brick",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    }
+  }
+}
