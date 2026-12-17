@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+  "files.eol": "\n",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "luau-lsp.sourcemap.rojoProjectFile": "01-hello-world/default.project.json",
+  "[luau]": {
+    "editor.defaultFormatter": "JohnnyMorganz.stylua"
+  },
+  "[markdown]": {
+    "files.trimTrailingWhitespace": false
+  }
+}

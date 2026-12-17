@@ -1,0 +1,11 @@
+{
+  "name": "01-hello-world",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    }
+  }
+}
