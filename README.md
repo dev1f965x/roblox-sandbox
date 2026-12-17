@@ -37,6 +37,7 @@ Both run in CI on every pull request.
 | Folder           | Topic                              |
 | ---------------- | ---------------------------------- |
 | `01-hello-world` | Verify the VS Code → Rojo → Studio pipeline |
+| `02-kill-brick`  | Spawn a part that kills characters on touch |
 
 ## Contributing
 

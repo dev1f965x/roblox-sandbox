@@ -3,7 +3,7 @@
   "files.eol": "\n",
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
-  "luau-lsp.sourcemap.rojoProjectFile": "01-hello-world/default.project.json",
+  "luau-lsp.sourcemap.rojoProjectFile": "02-kill-brick/default.project.json",
   "[luau]": {
     "editor.defaultFormatter": "JohnnyMorganz.stylua"
   },
