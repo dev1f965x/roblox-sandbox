@@ -1,7 +1,10 @@
 # Roblox place files (source of truth: code in Git, places in the cloud)
 *.rbxl
 *.rbxlx
-*.lock
+
+# Studio lock files for open place files
+*.rbxl.lock
+*.rbxlx.lock
 
 # Generated
 sourcemap.json
