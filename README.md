@@ -40,6 +40,7 @@ Both run in CI on every pull request.
 | `02-kill-brick`  | Spawn a part that kills characters on touch |
 | `03-coins`       | Collect respawning coins tracked on the leaderboard |
 | `04-tagged-coins` | Collect coins placed in Studio and found by the `Coin` tag |
+| `05-datastore`    | Save coins across sessions with DataStoreService |
 
 ## Contributing
 
