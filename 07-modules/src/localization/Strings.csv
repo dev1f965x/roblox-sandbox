@@ -1,0 +1,5 @@
+Key,Source,Context,Example,ko
+Shop.BuySpeedBoost,Speed boost ({cost} coins),,,속도 증가 ({cost}코인)
+Shop.Purchased,Speed boosted!,,,속도가 빨라졌어요!
+Shop.NotEnoughCoins,Not enough coins,,,코인이 부족해요
+Shop.AlreadyBoosted,Already boosted,,,이미 빨라진 상태예요
