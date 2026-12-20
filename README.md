@@ -39,6 +39,7 @@ Both run in CI on every pull request.
 | `01-hello-world` | Verify the VS Code → Rojo → Studio pipeline |
 | `02-kill-brick`  | Spawn a part that kills characters on touch |
 | `03-coins`       | Collect respawning coins tracked on the leaderboard |
+| `04-tagged-coins` | Collect coins placed in Studio and found by the `Coin` tag |
 
 ## Contributing
 
