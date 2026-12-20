@@ -1,0 +1,11 @@
+{
+  "name": "04-tagged-coins",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    }
+  }
+}
