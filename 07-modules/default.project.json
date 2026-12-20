@@ -1,0 +1,34 @@
+{
+  "name": "07-modules",
+  "tree": {
+    "$className": "DataModel",
+    "LocalizationService": {
+      "Strings": {
+        "$path": "src/localization/Strings.csv"
+      }
+    },
+    "ReplicatedStorage": {
+      "Remotes": {
+        "$className": "Folder",
+        "BuySpeedBoost": {
+          "$className": "RemoteEvent"
+        }
+      },
+      "Shared": {
+        "$path": "src/shared"
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}
