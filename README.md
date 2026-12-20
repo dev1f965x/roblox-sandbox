@@ -41,6 +41,7 @@ Both run in CI on every pull request.
 | `03-coins`       | Collect respawning coins tracked on the leaderboard |
 | `04-tagged-coins` | Collect coins placed in Studio and found by the `Coin` tag |
 | `05-datastore`    | Save coins across sessions with DataStoreService |
+| `06-remote-events` | Buy a speed boost through a button checked by the server |
 
 ## Contributing
 

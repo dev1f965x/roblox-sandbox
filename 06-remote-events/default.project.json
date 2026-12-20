@@ -1,0 +1,31 @@
+{
+  "name": "06-remote-events",
+  "tree": {
+    "$className": "DataModel",
+    "LocalizationService": {
+      "Strings": {
+        "$path": "src/localization/Strings.csv"
+      }
+    },
+    "ReplicatedStorage": {
+      "Remotes": {
+        "$className": "Folder",
+        "BuySpeedBoost": {
+          "$className": "RemoteEvent"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "Server": {
+        "$path": "src/server"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "Client": {
+          "$path": "src/client"
+        }
+      }
+    }
+  }
+}

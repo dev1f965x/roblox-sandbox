@@ -3,7 +3,7 @@
   "files.eol": "\n",
   "files.insertFinalNewline": true,
   "files.trimTrailingWhitespace": true,
-  "luau-lsp.sourcemap.rojoProjectFile": "05-datastore/default.project.json",
+  "luau-lsp.sourcemap.rojoProjectFile": "06-remote-events/default.project.json",
   "[luau]": {
     "editor.defaultFormatter": "JohnnyMorganz.stylua"
   },
